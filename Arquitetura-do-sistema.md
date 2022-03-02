@@ -1,0 +1,1 @@
+Esta página tem como objetivo definir e explicar a arquitetura empregada no sistema.
