@@ -4,4 +4,4 @@ Métricas de produtividade:
 
 Tabela de riscos:
 
-Reuniões diárias:
+Reuniões: As reuniões serão realizadas através da plataforma Slack, no horário de 15:00, a periodicidade será em dias alternados (segundas, quartas e sextas).
