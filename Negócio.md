@@ -4,4 +4,4 @@ Lean Canvas: técnicas utilizadas para validar hipóteses sobre a criação da i
 
 Matriz de valores: ferramenta usada para avaliar a percepção do valor da ideia proposta e de seus concorrentes na visão do cliente. Acesse [Matriz de Valor](https://drive.google.com/file/d/1IbyY1fVCUO8RJrJ8XMgrmHI3M3bRUMWt/view?usp=sharing).
 
-Pitch: apresentação breve e objetiva sobre a ideia. Link().
+Pitch: apresentação breve e objetiva sobre a ideia. Acesse [Pitch](https://drive.google.com/file/d/1osKedoEcmRc8jZA1ZTT6dlacp8cqfSOZ/view?usp=sharing).
