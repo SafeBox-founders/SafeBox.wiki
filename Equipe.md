@@ -7,4 +7,5 @@ Nossa equipe é formada por:
 [![**F**elipe Battisti](https://avatars.githubusercontent.com/u/48838290?v=4)](https://github.com/felipebattist) |
 
 | **V**itor Alan | **E**dvaldo Leite | **A**rnaldo Vitor | **C**leovaldo Junior | **F**elipe Battisti |
+
 | [@VitorAlan](https://github.com/VitorAlan) | [@EdvaldoLeite](https://github.com/EdvaldoHLeite) | [@arnaldovitor](https://github.com/arnaldovitor) | [@EdvaldoLeite](https://github.com/CleovaldoJunior) | [@arnaldovitor](https://github.com/felipebattist) | 
