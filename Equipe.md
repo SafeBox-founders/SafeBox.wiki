@@ -6,7 +6,7 @@ Durante a realização desse projeto, todos os integrantes desempenharão a tare
 [![**C**leovaldo Junior](https://avatars.githubusercontent.com/u/49132109?v=4)](https://github.com/CleovaldoJunior) |  
 [![**F**elipe Battisti](https://avatars.githubusercontent.com/u/48838290?v=4)](https://github.com/felipebattist) |
 
-| **C**o-Gerente | **T**estador      | **C**o-Gerente    | **T**estador         | **T**estador        |
+| **C**o-Gerente |    **T**estador   |   **C**o-Gerente  |     **T**estador     |     **T**estador    |
 
 | **V**itor Alan | **E**dvaldo Leite | **A**rnaldo Vitor | **C**leovaldo Junior | **F**elipe Battisti |
 
