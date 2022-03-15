@@ -4,4 +4,4 @@ User stories: Os testes de aceitação do sistema foram desenvolvidos no Pivotal
 
 Testes de aceitação: Os testes de aceitação foram desenvolvidos no Pivotal Tracker.
 
-Protótipos de telas: Os protótipos das telas do sistema foram desenvolvidas na plataforma Uizard. Acesse [protótipos de telas] (https://app.uizard.io/p/2eb009ca)
+Protótipos de telas: Os protótipos das telas do sistema foram desenvolvidas na plataforma Uizard. Acesse [protótipos de telas](https://app.uizard.io/p/2eb009ca).
